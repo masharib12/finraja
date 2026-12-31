@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B214D"/>
+      <stop offset="48%" stop-color="#1E4C7A"/>
+      <stop offset="78%" stop-color="#E7AC4C"/>
+      <stop offset="100%" stop-color="#8A5724"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="56%" r="42%">
+      <stop offset="0%" stop-color="#FFF2C2" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#FFC906" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#0B214D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sarovar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#224C74"/>
+      <stop offset="50%" stop-color="#0E2646"/>
+      <stop offset="100%" stop-color="#061428"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#sky)"/>
+  <circle cx="400" cy="296" r="230" fill="url(#sun)"/>
+  <!-- Soft golden clouds -->
+  <ellipse cx="200" cy="135" rx="145" ry="15" fill="#B6D2EA" opacity="0.16"/>
+  <ellipse cx="620" cy="122" rx="155" ry="16" fill="#FFE1A3" opacity="0.16"/>
+  <!-- Outer marble corridor arcade silhouette -->
+  <rect x="40" y="304" width="720" height="44" fill="#102544" opacity="0.82"/>
+  <rect x="40" y="294" width="720" height="12" fill="#0B1E3B"/>
+  <!-- Golden sanctuary silhouette rising from Sarovar -->
+  <g fill="#D99B29">
+    <rect x="330" y="266" width="140" height="80"/>
+    <!-- Central lotus dome -->
+    <path d="M362,266 Q358,218 400,192 Q442,218 438,266 Z"/>
+    <rect x="398" y="170" width="4" height="24"/>
+    <!-- Corner kiosks -->
+    <rect x="328" y="248" width="22" height="20"/>
+    <path d="M326,248 Q339,230 352,248 Z"/>
+    <rect x="450" y="248" width="22" height="20"/>
+    <path d="M448,248 Q461,230 474,248 Z"/>
+  </g>
+  <!-- Highlighted arched facade -->
+  <g fill="#0D2242" opacity="0.65">
+    <path d="M352,346 L352,308 Q366,294 380,308 L380,346 Z"/>
+    <path d="M388,346 L388,300 Q400,286 412,300 L412,346 Z"/>
+    <path d="M420,346 L420,308 Q434,294 448,308 L448,346 Z"/>
+  </g>
+  <!-- Golden causeway bridge -->
+  <rect x="195" y="340" width="140" height="10" fill="#18365D"/>
+  <!-- Calm reflecting pool -->
+  <rect x="0" y="346" width="800" height="194" fill="url(#sarovar)"/>
+  <!-- Shimmering golden reflection -->
+  <g fill="#FFC906" opacity="0.42">
+    <rect x="334" y="362" width="132" height="5" rx="2"/>
+    <rect x="348" y="382" width="104" height="4" rx="2"/>
+    <rect x="364" y="406" width="72" height="3.5" rx="2"/>
+    <rect x="342" y="432" width="116" height="3" rx="2"/>
+    <rect x="372" y="462" width="56" height="3" rx="2"/>
+  </g>
+</svg>

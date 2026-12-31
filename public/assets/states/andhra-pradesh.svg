@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B214D"/>
+      <stop offset="48%" stop-color="#176194"/>
+      <stop offset="82%" stop-color="#E1AA62"/>
+      <stop offset="100%" stop-color="#875637"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="72%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#FFF2C7" stop-opacity="0.9"/>
+      <stop offset="48%" stop-color="#FFC906" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0B214D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F98DD" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#0C3866"/>
+      <stop offset="100%" stop-color="#071730"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#sky)"/>
+  <circle cx="576" cy="248" r="200" fill="url(#sun)"/>
+  <circle cx="576" cy="248" r="34" fill="#FFF7DC" opacity="0.88"/>
+  <!-- Eastern Ghats layered coastal hills -->
+  <path d="M0,290 Q120,210 260,256 Q410,295 540,268 L620,300 L0,330 Z" fill="#173D63" opacity="0.72"/>
+  <path d="M0,318 Q170,250 320,300 T640,312 L800,322 L800,360 L0,360 Z" fill="#0F2D4F"/>
+  <!-- Sweeping Bay of Bengal bay -->
+  <path d="M0,348 Q260,332 540,344 L800,336 L800,540 L0,540 Z" fill="url(#sea)"/>
+  <!-- Golden sunrise path on sea -->
+  <g fill="#FFC906" opacity="0.34">
+    <rect x="530" y="356" width="90" height="3.5" rx="2"/>
+    <rect x="510" y="378" width="130" height="3.5" rx="2"/>
+    <rect x="536" y="404" width="84" height="3" rx="2"/>
+    <rect x="498" y="434" width="150" height="3" rx="2"/>
+  </g>
+  <!-- Headland lighthouse / coastal gopuram accent -->
+  <g fill="#0A1B36">
+    <path d="M0,364 Q140,348 250,410 Q310,446 390,468 L0,540 Z"/>
+    <rect x="136" y="294" width="22" height="72"/>
+    <polygon points="132,294 147,264 162,294"/>
+    <circle cx="147" cy="276" r="4" fill="#FFC906" opacity="0.9"/>
+  </g>
+  <!-- Port horizon crane silhouettes (Visakhapatnam maritime trade) -->
+  <g stroke="#0A1D38" stroke-width="2" opacity="0.55">
+    <line x1="650" y1="338" x2="650" y2="294"/>
+    <line x1="628" y1="306" x2="676" y2="298"/>
+    <line x1="696" y1="338" x2="696" y2="300"/>
+    <line x1="674" y1="312" x2="722" y2="304"/>
+  </g>
+</svg>

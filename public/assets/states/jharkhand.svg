@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B214D"/>
+      <stop offset="52%" stop-color="#194B76"/>
+      <stop offset="100%" stop-color="#2B7C9E"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7CD1EA" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#106FA0"/>
+      <stop offset="100%" stop-color="#071832"/>
+    </linearGradient>
+    <radialGradient id="mist" cx="54%" cy="72%" r="42%">
+      <stop offset="0%" stop-color="#EAF8FF" stop-opacity="0.5"/>
+      <stop offset="65%" stop-color="#5DB9E0" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B214D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#sky)"/>
+  <circle cx="170" cy="128" r="30" fill="#FFF3C7" opacity="0.78"/>
+  <circle cx="170" cy="128" r="95" fill="#FFC906" opacity="0.14"/>
+  <!-- Chotanagpur rolling forested hills -->
+  <path d="M0,256 Q160,188 330,226 T680,196 L800,228 L800,340 L0,340 Z" fill="#133859" opacity="0.65"/>
+  <path d="M0,290 Q200,234 400,270 T800,244 L800,390 L0,390 Z" fill="#0B2840"/>
+  <!-- Tiered Hundru-style waterfall plunge -->
+  <g>
+    <path d="M416,252 L456,252 L462,338 L412,338 Z" fill="#DDF5FF" opacity="0.9"/>
+    <path d="M466,258 L488,258 L494,344 L464,344 Z" fill="#A9E0F7" opacity="0.78"/>
+    <path d="M396,334 L486,334 L496,418 L392,418 Z" fill="#E8F9FF" opacity="0.88"/>
+    <path d="M482,340 L512,340 L520,416 L486,416 Z" fill="#B5E5F8" opacity="0.75"/>
+  </g>
+  <!-- Gorge rock cliffs -->
+  <path d="M0,262 L398,274 L388,430 L0,430 Z" fill="#0A1E36"/>
+  <path d="M510,262 L800,238 L800,430 L518,430 Z" fill="#081A30"/>
+  <!-- Pine / sal forest ridge line -->
+  <g fill="#08243A">
+    <polygon points="84,264 98,218 112,264"/>
+    <polygon points="122,268 140,210 158,268"/>
+    <polygon points="164,268 178,224 192,268"/>
+    <polygon points="622,256 638,208 654,256"/>
+    <polygon points="668,252 686,198 704,252"/>
+    <polygon points="712,248 728,210 744,248"/>
+  </g>
+  <!-- Plunge pool -->
+  <rect x="0" y="408" width="800" height="132" fill="url(#water)"/>
+  <ellipse cx="448" cy="414" rx="220" ry="62" fill="url(#mist)"/>
+  <!-- Water shimmer -->
+  <g fill="#E6F8FF" opacity="0.28">
+    <rect x="330" y="438" width="120" height="3" rx="2"/>
+    <rect x="468" y="458" width="108" height="3" rx="2"/>
+    <rect x="380" y="486" width="146" height="3" rx="2"/>
+  </g>
+</svg>

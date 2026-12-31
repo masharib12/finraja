@@ -1,0 +1,304 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-editorial: "Cormorant Garamond", Georgia, serif;
+  --font-montserrat: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+
+  /* Official Finraja logo palette (extracted from Finraja_logo-2-1024x310.png) */
+  --color-finraja-blue: #0F98DD;
+  --color-finraja-blue-hover: #0C7FB8;
+  --color-finraja-blue-light: #16A1E2;
+  --color-finraja-navy: #0B214D;
+  --color-finraja-navy-deep: #08183A;
+  --color-finraja-slate: #12316B;
+  --color-finraja-royal: #164085;
+  --color-finraja-yellow: #FFC906;
+  --color-finraja-orange: #FDA608;
+  --color-finraja-orange-hover: #E89200;
+  --color-finraja-grey: #6E7171;
+}
+
+:root {
+  /* Dynamically synced from website_branding in MySQL via CmsContext */
+  --brand-primary-blue: #0F98DD;
+  --brand-primary: #0F98DD;
+  --brand-navy: #0B214D;
+  --brand-navy-deep: #08183A;
+  --brand-yellow: #FFC906;
+  --brand-orange: #FDA608;
+  --brand-accent: #FDA608;
+  --brand-accent-light: #FFC906;
+  --brand-bg: #FFFFFF;
+  --brand-section-bg: #F4F7FB;
+  --brand-text: #162238;
+  --brand-button-bg: #0F98DD;
+  --brand-button-hover: #0C7FB8;
+  --brand-header-bg: #FFFFFF;
+  --brand-header-text: #0B214D;
+  --brand-footer-bg: #0B214D;
+  --brand-footer-text: #E2E8F0;
+  --site-container-max-width: 1380px;
+
+  /* Unified Service Inner Page Design Tokens (Pharmaceutical reference system) */
+  --svc-page-bg: #F4F7FB;
+  --svc-surface: #FFFFFF;
+  --svc-surface-muted: #F8FAFC;
+  --svc-surface-soft: #F4F7FB;
+  --svc-surface-tint: #EBF6FC;
+  --svc-border: #E2E8F0;
+  --svc-border-accent: rgba(15, 152, 221, 0.35);
+  --svc-text-primary: #162238;
+  --svc-text-heading: #0B214D;
+  --svc-text-muted: #6E7171;
+  --svc-radius-card: 1rem;
+  --svc-radius-inner: 0.75rem;
+  --svc-radius-control: 0.5rem;
+  --svc-shadow-card: 0 1px 3px 0 rgba(11, 33, 77, 0.06), 0 1px 2px -1px rgba(11, 33, 77, 0.04);
+  --svc-shadow-card-hover: 0 8px 24px -10px rgba(11, 33, 77, 0.14);
+  --svc-hero-overlay: linear-gradient(110deg, rgba(8, 24, 58, 0.94) 0%, rgba(11, 33, 77, 0.88) 55%, rgba(15, 75, 130, 0.82) 100%);
+  --svc-cta-overlay: linear-gradient(120deg, #08183A 0%, #0B214D 58%, #0F5E9C 100%);
+  --svc-btn-primary-bg: #FDA608;
+  --svc-btn-primary-hover: #FFC906;
+  --svc-btn-primary-text: #0B214D;
+  --svc-tab-active-bg: #0B214D;
+  --svc-tab-active-text: #FFFFFF;
+  --svc-tab-indicator: #0F98DD;
+  --svc-tab-indicator-vertical: #FDA608;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--brand-bg);
+  color: var(--brand-text);
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--brand-bg);
+  color: var(--brand-text);
+  overflow-x: clip;
+}
+
+/* Shared layout container matching the Header/Navigation width across all pages */
+.finraja-container {
+  width: 100%;
+  max-width: var(--site-container-max-width);
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .finraja-container {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .finraja-container {
+    padding-inline: 2rem;
+  }
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle architectural grid background for hero & dark navy sections */
+.bg-finraja-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Updates ticker infinite marquee */
+@keyframes finraja-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-finraja-marquee {
+  display: flex;
+  width: max-content;
+  animation: finraja-marquee 38s linear infinite;
+}
+
+.animate-finraja-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Branded preloader animations (compositor-only transform & opacity) */
+@keyframes finraja-rocket-float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes finraja-progress-sweep {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes finraja-thrust {
+  0%, 100% {
+    opacity: 0.7;
+    transform: scaleY(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scaleY(1.15);
+  }
+}
+
+@keyframes finraja-bar-shimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(220%);
+  }
+}
+
+@keyframes finraja-active-glow {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+@keyframes finraja-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-finraja-rocket {
+  animation: finraja-rocket-float 1.6s ease-in-out infinite;
+}
+
+.animate-finraja-thrust {
+  transform-origin: top center;
+  animation: finraja-thrust 0.45s ease-in-out infinite;
+}
+
+.animate-finraja-progress {
+  animation: finraja-progress-sweep 1.25s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-finraja-bar-shimmer {
+  animation: finraja-bar-shimmer 2.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+.animate-finraja-active-glow {
+  animation: finraja-active-glow 2.6s ease-in-out infinite;
+}
+
+.animate-finraja-spin {
+  animation: finraja-spin 1.15s linear infinite;
+}
+
+@keyframes finraja-client-marquee {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-finraja-client-marquee {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: finraja-client-marquee var(--finraja-marquee-duration, 32s) linear infinite;
+}
+
+.finraja-client-marquee-paused {
+  animation-play-state: paused;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .finraja-client-marquee-wrap:hover .animate-finraja-client-marquee {
+    animation-play-state: paused;
+  }
+}
+
+.finraja-client-marquee-wrap:focus-within .animate-finraja-client-marquee {
+  animation-play-state: paused;
+}
+
+@keyframes finraja-hero-zoom {
+  0% {
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-finraja-hero-zoom {
+  animation: finraja-hero-zoom 1.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-finraja-marquee,
+  .animate-finraja-client-marquee,
+  .animate-finraja-hero-zoom,
+  .animate-finraja-rocket,
+  .animate-finraja-thrust,
+  .animate-finraja-progress,
+  .animate-finraja-bar-shimmer,
+  .animate-finraja-active-glow,
+  .animate-finraja-spin {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Refined scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f4f7fb;
+}
+::-webkit-scrollbar-thumb {
+  background: #b8c7d9;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0F98DD;
+}

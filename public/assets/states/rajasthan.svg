@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B214D"/>
+      <stop offset="40%" stop-color="#4A3D6B"/>
+      <stop offset="72%" stop-color="#DA853B"/>
+      <stop offset="100%" stop-color="#8C4227"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="68%" cy="56%" r="38%">
+      <stop offset="0%" stop-color="#FFF0BC" stop-opacity="0.96"/>
+      <stop offset="46%" stop-color="#FDA608" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#FDA608" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="dune1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9E572C"/>
+      <stop offset="100%" stop-color="#2E1C28"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#sky)"/>
+  <circle cx="544" cy="302" r="215" fill="url(#sun)"/>
+  <circle cx="544" cy="296" r="46" fill="#FFF3CA" opacity="0.9"/>
+  <!-- Palace fort ridge silhouette -->
+  <g fill="#261E38" opacity="0.88">
+    <rect x="70" y="274" width="210" height="72"/>
+    <rect x="86" y="246" width="160" height="32"/>
+    <rect x="110" y="220" width="96" height="28"/>
+    <path d="M122,220 Q138,196 154,220 Z"/>
+    <path d="M162,220 Q178,196 194,220 Z"/>
+    <path d="M214,246 Q230,222 246,246 Z"/>
+    <path d="M64,274 L76,248 L88,274 Z"/>
+    <path d="M266,274 L278,248 L290,274 Z"/>
+  </g>
+  <!-- Palace window glow -->
+  <g fill="#FFC906" opacity="0.52">
+    <rect x="108" y="286" width="4" height="6" rx="2"/><rect x="128" y="286" width="4" height="6" rx="2"/>
+    <rect x="148" y="286" width="4" height="6" rx="2"/><rect x="168" y="286" width="4" height="6" rx="2"/>
+    <rect x="188" y="286" width="4" height="6" rx="2"/><rect x="208" y="286" width="4" height="6" rx="2"/>
+    <rect x="128" y="258" width="4" height="6" rx="2"/><rect x="156" y="258" width="4" height="6" rx="2"/>
+    <rect x="184" y="258" width="4" height="6" rx="2"/>
+  </g>
+  <!-- Rolling Thar desert dunes -->
+  <path d="M0,336 Q190,295 390,342 T800,320 L800,540 L0,540 Z" fill="#6F392A"/>
+  <path d="M0,382 Q240,328 500,396 T800,370 L800,540 L0,540 Z" fill="url(#dune1)"/>
+  <path d="M0,432 Q210,392 430,446 T800,418 L800,540 L0,540 Z" fill="#131932"/>
+  <!-- Solar glint line along dune crest -->
+  <path d="M0,382 Q240,328 500,396 T800,370" fill="none" stroke="#FFC906" stroke-width="2" opacity="0.3"/>
+</svg>

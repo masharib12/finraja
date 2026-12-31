@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B214D"/>
+      <stop offset="55%" stop-color="#0F5C8C"/>
+      <stop offset="100%" stop-color="#2B89A8"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6CC4E0" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#0F98DD" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#08183A"/>
+    </linearGradient>
+    <radialGradient id="mist" cx="50%" cy="68%" r="45%">
+      <stop offset="0%" stop-color="#E4F6FF" stop-opacity="0.5"/>
+      <stop offset="60%" stop-color="#66C2E8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B214D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#sky)"/>
+  <circle cx="640" cy="118" r="32" fill="#FFF3C7" opacity="0.8"/>
+  <circle cx="640" cy="118" r="95" fill="#FFC906" opacity="0.15"/>
+  <!-- Misty plateau ridges -->
+  <path d="M0,225 Q180,175 350,205 T700,185 L800,200 L800,320 L0,320 Z" fill="#103658" opacity="0.65"/>
+  <!-- Forested crescent cliff lip (Chitrakote inspired) -->
+  <path d="M0,260 Q140,235 280,250 L540,248 Q680,235 800,262 L800,310 L0,310 Z" fill="#0B2A3E"/>
+  <!-- Forest crown silhouettes along top -->
+  <g fill="#0A3347">
+    <circle cx="60" cy="242" r="24"/><circle cx="105" cy="238" r="28"/><circle cx="155" cy="244" r="22"/>
+    <circle cx="640" cy="238" r="26"/><circle cx="685" cy="234" r="30"/><circle cx="740" cy="242" r="24"/>
+  </g>
+  <!-- Sweeping waterfall curtains -->
+  <g>
+    <rect x="200" y="254" width="400" height="145" fill="#0E3854"/>
+    <path d="M210,254 L236,254 L228,402 L202,402 Z" fill="#CBEFFF" opacity="0.85"/>
+    <path d="M248,254 L292,254 L288,406 L244,406 Z" fill="#E8F9FF" opacity="0.9"/>
+    <path d="M306,254 L360,254 L356,412 L302,412 Z" fill="#BFE9FA" opacity="0.8"/>
+    <path d="M372,254 L428,254 L430,414 L374,414 Z" fill="#F0FBFF" opacity="0.92"/>
+    <path d="M442,254 L504,254 L500,410 L440,410 Z" fill="#B6E4F7" opacity="0.82"/>
+    <path d="M518,254 L556,254 L562,404 L520,404 Z" fill="#E0F7FF" opacity="0.88"/>
+    <path d="M568,254 L592,254 L598,400 L572,400 Z" fill="#A6D9EF" opacity="0.7"/>
+  </g>
+  <!-- Rocky flanks -->
+  <path d="M0,254 L212,254 L196,420 L0,435 Z" fill="#0B2239"/>
+  <path d="M588,254 L800,254 L800,435 L604,420 Z" fill="#0B2239"/>
+  <!-- River pool -->
+  <rect x="0" y="392" width="800" height="148" fill="url(#water)"/>
+  <ellipse cx="400" cy="396" rx="340" ry="70" fill="url(#mist)"/>
+  <!-- Ripples -->
+  <g fill="#E4F7FF" opacity="0.3">
+    <rect x="260" y="424" width="120" height="3" rx="2"/>
+    <rect x="420" y="440" width="110" height="3" rx="2"/>
+    <rect x="310" y="468" width="180" height="3" rx="2"/>
+    <rect x="200" y="495" width="90" height="2.5" rx="1.5"/>
+  </g>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B214D"/>
+      <stop offset="46%" stop-color="#1E5282"/>
+      <stop offset="76%" stop-color="#E5A24C"/>
+      <stop offset="100%" stop-color="#9A5C35"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="62%" r="38%">
+      <stop offset="0%" stop-color="#FFF0BC" stop-opacity="0.95"/>
+      <stop offset="42%" stop-color="#FFC906" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FDA608" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="rann" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D2E2F0"/>
+      <stop offset="35%" stop-color="#759CC2"/>
+      <stop offset="100%" stop-color="#0C2142"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#sky)"/>
+  <circle cx="400" cy="336" r="215" fill="url(#sun)"/>
+  <circle cx="400" cy="316" r="44" fill="#FFF7D9" opacity="0.92"/>
+  <!-- High geometric sky lines -->
+  <ellipse cx="190" cy="140" rx="160" ry="16" fill="#B2D0EA" opacity="0.16"/>
+  <ellipse cx="640" cy="112" rx="140" ry="14" fill="#FFE0A6" opacity="0.16"/>
+  <!-- Salt-flat white Rann horizon -->
+  <rect x="0" y="348" width="800" height="192" fill="url(#rann)"/>
+  <!-- Modhera-inspired Sun Temple stepped silhouette -->
+  <g fill="#0A1B36">
+    <!-- Left and right pavilion tiers -->
+    <rect x="170" y="318" width="460" height="32"/>
+    <rect x="210" y="294" width="380" height="26"/>
+    <!-- Central shikhar & mandapa -->
+    <path d="M280,294 L305,248 L355,248 L380,294 Z"/>
+    <path d="M352,294 L375,208 L400,178 L425,208 L448,294 Z"/>
+    <path d="M420,294 L445,248 L495,248 L520,294 Z"/>
+    <!-- Finial spire -->
+    <rect x="398" y="156" width="4" height="24"/>
+    <ellipse cx="400" cy="176" rx="12" ry="4"/>
+    <!-- Stepped Kund tank cutout foreground -->
+    <polygon points="150,350 650,350 620,382 180,382" fill="#173861" opacity="0.85"/>
+    <polygon points="198,382 602,382 572,412 228,412" fill="#122E52" opacity="0.9"/>
+    <polygon points="246,412 554,412 528,438 272,438" fill="#0B2142"/>
+  </g>
+  <!-- Geometric wind turbines on distant horizon (modern industrial Gujarat) -->
+  <g stroke="#0D2748" stroke-width="2.5" opacity="0.55">
+    <line x1="92" y1="348" x2="92" y2="278"/>
+    <line x1="92" y1="278" x2="72" y2="264"/><line x1="92" y1="278" x2="112" y2="266"/><line x1="92" y1="278" x2="92" y2="300"/>
+    <line x1="708" y1="348" x2="708" y2="274"/>
+    <line x1="708" y1="274" x2="686" y2="260"/><line x1="708" y1="274" x2="728" y2="262"/><line x1="708" y1="274" x2="708" y2="296"/>
+  </g>
+  <!-- Warm reflection strip on salt flats -->
+  <g fill="#FFC906" opacity="0.28">
+    <rect x="330" y="360" width="140" height="4" rx="2"/>
+    <rect x="360" y="458" width="80" height="3" rx="2"/>
+    <rect x="315" y="482" width="170" height="3" rx="2"/>
+  </g>
+</svg>

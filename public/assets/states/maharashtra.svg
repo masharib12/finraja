@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B214D"/>
+      <stop offset="48%" stop-color="#1E4D7B"/>
+      <stop offset="76%" stop-color="#C98A4B"/>
+      <stop offset="100%" stop-color="#4A352E"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="62%" cy="54%" r="36%">
+      <stop offset="0%" stop-color="#FFE08A" stop-opacity="0.9"/>
+      <stop offset="45%" stop-color="#FDA608" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FDA608" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D3E63"/>
+      <stop offset="50%" stop-color="#0E2544"/>
+      <stop offset="100%" stop-color="#071326"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE0A3" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B214D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#sky)"/>
+  <circle cx="496" cy="292" r="210" fill="url(#sun)"/>
+  <circle cx="496" cy="285" r="34" fill="#FFF0C4" opacity="0.88"/>
+  <!-- Soft horizon clouds -->
+  <ellipse cx="180" cy="145" rx="140" ry="18" fill="#8FB6D9" opacity="0.16"/>
+  <ellipse cx="610" cy="120" rx="165" ry="16" fill="#A6CBE8" opacity="0.14"/>
+  <ellipse cx="360" cy="195" rx="120" ry="14" fill="#FFD59E" opacity="0.18"/>
+  <!-- Sahyadri distant ridge -->
+  <path d="M0,330 Q110,270 210,305 T420,295 T630,275 T800,310 L800,380 L0,380 Z" fill="#173255" opacity="0.6"/>
+  <!-- Mumbai twilight skyline -->
+  <g fill="#0D2240" opacity="0.88">
+    <rect x="40" y="290" width="28" height="80"/>
+    <rect x="74" y="268" width="22" height="102"/>
+    <rect x="102" y="284" width="32" height="86"/>
+    <rect x="142" y="246" width="26" height="124"/>
+    <rect x="174" y="274" width="20" height="96"/>
+    <rect x="200" y="288" width="30" height="82"/>
+    <rect x="570" y="262" width="24" height="108"/>
+    <rect x="600" y="236" width="30" height="134"/>
+    <rect x="636" y="270" width="22" height="100"/>
+    <rect x="664" y="252" width="34" height="118"/>
+    <rect x="706" y="280" width="26" height="90"/>
+    <rect x="738" y="294" width="30" height="76"/>
+  </g>
+  <!-- City window glints -->
+  <g fill="#FFC906" opacity="0.45">
+    <rect x="148" y="262" width="3" height="3"/><rect x="156" y="262" width="3" height="3"/>
+    <rect x="148" y="274" width="3" height="3"/><rect x="156" y="286" width="3" height="3"/>
+    <rect x="608" y="252" width="3" height="3"/><rect x="618" y="252" width="3" height="3"/>
+    <rect x="608" y="266" width="3" height="3"/><rect x="618" y="278" width="3" height="3"/>
+    <rect x="674" y="268" width="3" height="3"/><rect x="684" y="280" width="3" height="3"/>
+  </g>
+  <!-- Gateway of India monumental silhouette -->
+  <g fill="#0A1B36">
+    <!-- Base plinth -->
+    <rect x="295" y="346" width="210" height="26"/>
+    <!-- Left and right towers -->
+    <rect x="305" y="242" width="36" height="104"/>
+    <rect x="459" y="242" width="36" height="104"/>
+    <!-- Side upper turrets -->
+    <path d="M303,242 L323,218 L343,242 Z"/>
+    <path d="M457,242 L477,218 L497,242 Z"/>
+    <!-- Central body -->
+    <rect x="336" y="226" width="128" height="44"/>
+    <rect x="336" y="270" width="26" height="76"/>
+    <rect x="438" y="270" width="26" height="76"/>
+    <!-- Inner pointed arch -->
+    <path d="M362,346 L362,295 Q400,248 438,295 L438,346 L422,346 L422,300 Q400,268 378,300 L378,346 Z"/>
+    <!-- Roof parapet & central dome -->
+    <rect x="348" y="212" width="104" height="16"/>
+    <path d="M372,212 Q400,174 428,212 Z"/>
+    <rect x="398" y="168" width="4" height="14"/>
+    <circle cx="356" cy="208" r="7"/>
+    <circle cx="444" cy="208" r="7"/>
+  </g>
+  <!-- Sea / Harbor -->
+  <rect x="0" y="366" width="800" height="174" fill="url(#water)"/>
+  <!-- Sun reflection ripples -->
+  <g fill="#FFC906" opacity="0.32">
+    <rect x="462" y="378" width="68" height="4" rx="2"/>
+    <rect x="442" y="394" width="108" height="4" rx="2"/>
+    <rect x="454" y="414" width="86" height="3" rx="2"/>
+    <rect x="430" y="436" width="132" height="3" rx="2"/>
+    <rect x="465" y="462" width="64" height="3" rx="2"/>
+  </g>
+  <!-- Warm mist band -->
+  <rect x="0" y="320" width="800" height="65" fill="url(#mist)"/>
+  <!-- Subtle archway glow -->
+  <path d="M378,346 L378,302 Q400,270 422,302 L422,346 Z" fill="#FDA608" opacity="0.24"/>
+</svg>

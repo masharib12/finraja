@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B214D"/>
+      <stop offset="45%" stop-color="#224C7A"/>
+      <stop offset="78%" stop-color="#D99A63"/>
+      <stop offset="100%" stop-color="#704037"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="56%" r="40%">
+      <stop offset="0%" stop-color="#FFE6B5" stop-opacity="0.88"/>
+      <stop offset="50%" stop-color="#FDA608" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#0B214D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="river" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#254C75"/>
+      <stop offset="50%" stop-color="#112C4F"/>
+      <stop offset="100%" stop-color="#07152B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="540" fill="url(#sky)"/>
+  <circle cx="400" cy="298" r="225" fill="url(#halo)"/>
+  <!-- Soft pastel clouds -->
+  <ellipse cx="180" cy="128" rx="145" ry="16" fill="#C9DCEF" opacity="0.16"/>
+  <ellipse cx="640" cy="148" rx="165" ry="15" fill="#FFD9AB" opacity="0.16"/>
+  <!-- Riverside embankment -->
+  <rect x="0" y="348" width="800" height="192" fill="url(#river)"/>
+  <!-- Classic domed riverside monument silhouette -->
+  <g fill="#0A1B36">
+    <!-- Wide plinth terrace -->
+    <rect x="190" y="328" width="420" height="24"/>
+    <!-- Corner minarets -->
+    <rect x="206" y="198" width="14" height="130"/>
+    <path d="M204,198 L213,182 L222,198 Z"/>
+    <rect x="580" y="198" width="14" height="130"/>
+    <path d="M578,198 L587,182 L596,198 Z"/>
+    <rect x="262" y="232" width="10" height="96"/>
+    <rect x="528" y="232" width="10" height="96"/>
+    <!-- Main symmetrical body -->
+    <rect x="306" y="242" width="188" height="86"/>
+    <!-- Central lofty dome -->
+    <path d="M350,242 Q346,184 400,152 Q454,184 450,242 Z"/>
+    <rect x="398" y="132" width="4" height="22"/>
+    <!-- Side chhatri domes -->
+    <path d="M318,242 Q334,208 350,242 Z"/>
+    <path d="M450,242 Q466,208 482,242 Z"/>
+  </g>
+  <!-- Arched doorway glow -->
+  <path d="M376,328 L376,282 Q400,256 424,282 L424,328 Z" fill="#FFE0A3" opacity="0.22"/>
+  <path d="M326,328 L326,294 Q342,278 358,294 L358,328 Z" fill="#FFE0A3" opacity="0.16"/>
+  <path d="M442,328 L442,294 Q458,278 474,294 L474,328 Z" fill="#FFE0A3" opacity="0.16"/>
+  <!-- Soft river reflection -->
+  <g fill="#0A1B36" opacity="0.45">
+    <path d="M352,358 Q348,408 400,432 Q452,408 448,358 Z"/>
+    <rect x="306" y="352" width="188" height="18"/>
+  </g>
+  <g fill="#FFC906" opacity="0.24">
+    <rect x="348" y="376" width="104" height="3" rx="2"/>
+    <rect x="318" y="408" width="164" height="3" rx="2"/>
+    <rect x="366" y="446" width="68" height="3" rx="2"/>
+  </g>
+</svg>
