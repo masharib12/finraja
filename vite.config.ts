@@ -9,6 +9,9 @@ export default defineConfig(() => {
   const projectDir = import.meta.dirname;
 
   return {
+    // GitHub Pages repository path
+    base: '/finraja/',
+
     plugins: [
       react(),
       tailwindcss(),
@@ -54,8 +57,6 @@ export default defineConfig(() => {
       host: '0.0.0.0',
       port: 3000,
       strictPort: true,
-
-      // Allow all hostnames for temporary LocalTunnel demos.
       allowedHosts: true,
 
       hmr: process.env.DISABLE_HMR !== 'true',
